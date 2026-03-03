@@ -6,7 +6,6 @@ import { SANPHAM_DATA, Product } from '@/models/sanpham';
 const { Search } = Input;
 
 const BaiTap1 = () => {
-    const [formthamchieu]=Form.useForm();
     const [data, setData] = useState<Product[]>([]);
     const [visible, setVisible] = useState(false);
     const [keyword, setKeyword] = useState('');
@@ -217,7 +216,7 @@ const BaiTap1 = () => {
                 onCancel={() => setIsEditModalOpen(false)}
                 destroyOnClose
             >
-                <Form onFinish={handleUpdateProduct} form={formthamchieu}>
+                <Form onFinish={handleUpdateProduct} form={form}>
                     <Form.Item
                     label="Tên sản phẩm"
                     name="name"

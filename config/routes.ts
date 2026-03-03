@@ -1,4 +1,6 @@
-﻿export default [
+﻿import component from "@/locales/en-US/component";
+
+export default [
 	{
 		path: '/user',
 		layout: false,
@@ -53,6 +55,18 @@
 		name:"Bài tập 2",
 		icon:'ShopOutlined',
 		component:'./bai2',
+	},
+	{
+		path:'/RandomNumber',
+		name: "RandomNumber",
+		icon: 'DollarOutlined',
+		component: './RandomNumber'
+	},
+	{
+		path:'quanlytiendo',
+		name: "Quản lý tiến độ",
+		icon:'SolutionOutlined',
+		component: './Quanlytiendo'
 	},
 
 	// DANH MUC HE THONG
