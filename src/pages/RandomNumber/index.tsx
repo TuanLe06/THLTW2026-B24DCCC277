@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Card, InputNumber, Button, message, Typography } from 'antd';
-import { TaoSoNgauNhien } from '@/models/randomnumber';
+import { TaoSoNgauNhien } from '@/models/RandomNumber';
 
 const { Title, Text } = Typography;
 
