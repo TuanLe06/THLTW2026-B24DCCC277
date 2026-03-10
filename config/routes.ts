@@ -68,6 +68,18 @@ export default [
 		icon:'SolutionOutlined',
 		component: './Quanlytiendo'
 	},
+	{
+		path:'oantuti',
+		name:"Oẳn Tù Tì",
+		icon:'FireOutlined',
+		component:'./OanTuTi'
+	},
+	{
+		path:'quanlidethi',
+		name:"Quản lí đề thi",
+		icon:'FileTextOutlined',
+		component:'./QuanLiDeThi'
+	},
 
 	// DANH MUC HE THONG
 	// {
