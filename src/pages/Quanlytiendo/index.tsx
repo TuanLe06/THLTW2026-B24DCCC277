@@ -30,13 +30,13 @@ const Bai2 = () => {
   const [GhiChu, SetGhiChu] = useState('');
   const [LichDangSua, SetLichDangSua] = useState<LichHoc | null>(null);
 
-  // LOAD
+  // TẢI DỮ LIỆU
   useEffect(() => {
     SetDanhSachMon(JSON.parse(localStorage.getItem('MonHoc') || '[]'));
     SetDanhSachLich(JSON.parse(localStorage.getItem('LichHoc') || '[]'));
   }, []);
 
-  // SAVE
+  // LƯU DỮ LIỆU
   useEffect(() => {
     localStorage.setItem('MonHoc', JSON.stringify(DanhSachMon));
   }, [DanhSachMon]);
@@ -45,7 +45,7 @@ const Bai2 = () => {
     localStorage.setItem('LichHoc', JSON.stringify(DanhSachLich));
   }, [DanhSachLich]);
 
-  // THÊM MÔN
+  // THÊM MÔN HỌC
   const ThemMon = () => {
     if (!TenMon) return;
 
@@ -59,7 +59,7 @@ const Bai2 = () => {
     SetTenMon('');
   };
 
-  // XÓA MÔN
+  // XÓA MÔN HỌC
   const XoaMon = (Id: number) => {
     SetDanhSachMon(DanhSachMon.filter(m => m.Id !== Id));
     SetDanhSachLich(DanhSachLich.filter(l => l.MonId !== Id));

@@ -81,6 +81,12 @@ export default [
 		component:'./QuanLiDeThi'
 	},
 
+	{
+		path:'dichvu',
+		name:"Dịch vụ",
+		icon:'SettingOutlined',
+		component:'./DichVu'
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
