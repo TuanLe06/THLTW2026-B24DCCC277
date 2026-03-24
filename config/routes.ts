@@ -87,6 +87,12 @@ export default [
 		icon:'SettingOutlined',
 		component:'./DichVu'
 	},
+	{
+		path:'quanlivanbang',
+		name:"Quản lí văn bằng",
+		icon:'FileDoneOutlined',
+		component:'./QuanLiVanBang'
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
