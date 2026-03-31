@@ -93,6 +93,13 @@ export default [
 		icon:'FileDoneOutlined',
 		component:'./QuanLiVanBang'
 	},
+	
+	{
+		path: 'quanliclb',
+		name: "Quản lí CLB",
+		icon: 'TeamOutlined',
+		component: './QuanLiCLB'
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
