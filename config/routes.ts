@@ -100,6 +100,12 @@ export default [
 		icon: 'TeamOutlined',
 		component: './QuanLiCLB'
 	},
+	{
+		path:'quanlidulich',
+		name:"Quản lí du lịch",
+		icon:'CarOutlined',
+		component:'./QuanLiDuLich'
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
