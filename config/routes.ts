@@ -106,6 +106,12 @@ export default [
 		icon:'CarOutlined',
 		component:'./QuanLiDuLich'
 	},
+	{
+		path: 'quanlikhoahoc',
+		name:"Quản lí khóa học",
+		icon:'BookOutlined',
+		component:'./QuanLiKhoaHoc'
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
