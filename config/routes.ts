@@ -112,6 +112,12 @@ export default [
 		icon:'BookOutlined',
 		component:'./QuanLiKhoaHoc'
 	},
+	{
+		path: 'blogcanhan',
+		name:"Blog cá nhân",
+		icon:'ReadOutlined',
+		component:'./BlogCaNhan'
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
