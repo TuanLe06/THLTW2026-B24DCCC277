@@ -118,6 +118,12 @@ export default [
 		icon:'ReadOutlined',
 		component:'./BlogCaNhan'
 	},
+	{
+		path:'theodoisuckhoe',
+		name:"Theo dõi sức khỏe",
+		icon:'HeartOutlined',
+		component:'./TheoDoiSucKhoe'
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
