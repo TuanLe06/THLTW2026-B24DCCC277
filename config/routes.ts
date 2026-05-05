@@ -124,6 +124,12 @@ export default [
 		icon:'HeartOutlined',
 		component:'./TheoDoiSucKhoe'
 	},
+	{
+		path:'toduweb',
+		name:"Todo Web",
+		icon:'CheckOutlined',
+		component:'./TodoWeb'
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
